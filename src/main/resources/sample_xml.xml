@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<diagram>
+    <state_list>
+        <state name="s0" action="set_pin_mask" act_name="a0" act_prm1="0x400" act_prm2="0x1c00">
+            <transition name="to_s1" to="s1" event="btn_click" event_prm="6" />
+            <transition name="to_s2" to="s2" event="timeout" event_prm="1000" />
+        </state>
+
+        <state name="s1" action="set_pin_mask" act_name="a1" act_prm1="0x800" act_prm2="0x1c00">
+            <transition name="to_s0" to="s0" event="btn_click" event_prm="6" />
+        </state>
+
+        <state name="s2" action="set_pin_mask" act_name="a2" act_prm1="0x1000" act_prm2="0x1c00">
+            <transition name="to_s0" to="s0" event="timeout" event_prm="2000" />
+        </state>
+    </state_list>
+</diagram>
